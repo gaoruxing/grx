@@ -1,6 +1,9 @@
 # 域名 关键字
 # CR TubeGet 软件网 域名
 DOMAIN-KEYWORD,cr-soft
+# 专线机场 域名
+DOMAIN-KEYWORD,lamgo.io
+DOMAIN-KEYWORD,iplc.app
 # 域名 后缀
 # 濡鈊的 Cloudflare 域名
 DOMAIN-SUFFIX,ruxin.org
@@ -31,7 +34,5 @@ DOMAIN-SUFFIX,qingyingyong.net
 DOMAIN-SUFFIX,cnoshome.com
 # 海豹办公 AI 域名
 DOMAIN-SUFFIX,xingmasoft.com
-# 专线机场 域名
-DOMAIN-SUFFIX,lamgo.io
-DOMAIN-SUFFIX,iplc.app
+
 
