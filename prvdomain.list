@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,iventoy.com
 DOMAIN-SUFFIX,ventoy.net
 # 系统总裁 域名
 DOMAIN-SUFFIX,sysceo.com
+DOMAIN-SUFFIX,usbrun.com
 # Docker 容器 域名
 DOMAIN-SUFFIX,docker.com
 # 代理加速 域名
@@ -35,4 +36,3 @@ DOMAIN-SUFFIX,xingmasoft.com
 # 专线机场 域名
 DOMAIN-SUFFIX,lamgo.io
 DOMAIN-SUFFIX,iplc.app
-
